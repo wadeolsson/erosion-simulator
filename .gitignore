@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# Simulation output. Runs are reproducible from the CLI flags in the README,
+# and the .npz state files are large, so only the curated docs/ images are kept.
+outputs*/
+tests_hardness/

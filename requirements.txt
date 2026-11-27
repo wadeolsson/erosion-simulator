@@ -1,0 +1,5 @@
+numpy>=1.23
+vispy>=0.14
+PyQt6>=6.6
+Pillow>=10.0
+numba>=0.58
